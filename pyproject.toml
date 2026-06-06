@@ -1,0 +1,27 @@
+[project]
+name = "shelfloop"
+version = "0.1.0"
+description = "Community book-sharing backend built with FastAPI."
+requires-python = ">=3.11"
+dependencies = [
+    "alembic>=1.13.2",
+    "asyncpg>=0.29.0",
+    "email-validator>=2.2.0",
+    "fastapi>=0.115.0",
+    "greenlet>=3.0.3",
+    "httpx>=0.27.2",
+    "passlib[bcrypt]>=1.7.4",
+    "psycopg[binary]>=3.2.1",
+    "pydantic-settings>=2.4.0",
+    "python-jose[cryptography]>=3.3.0",
+    "python-multipart>=0.0.9",
+    "sqlalchemy>=2.0.32",
+    "uvicorn[standard]>=0.30.6",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
